@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #10375c;
+    --secondary-color: #2e80ce;
+}
+
+html,
+body {
+    scroll-behavior: smooth;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: "Sora", sans-serif;
+}
+/* =========== Common  ============ */
+.container {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* .btn {
+    display: inline-block;
+    min-width: 186px;
+    padding: 0 16px;
+    line-height: 68px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #fff;
+    border-radius: 14px;
+    background: var(--primary-color);
+    box-shadow: 0 10px 50px 0 rgba(0, 0, 0, 0.05);
+    border: 1px solid transparent;
+    transition: all ease 0.25s;
+} */
+
+.btn {
+    --height: 60px;
+
+    display: inline-block;
+    height: var(--height);
+    padding: 0 20px;
+    color: #fff;
+    text-align: center;
+    font-size: 1.6rem;
+    line-height: var(--height);
+    font-weight: 400;
+    background-color: var(--secondary-color);
+    border: 1px solid transparent;
+    border-radius: 999px;
+    min-width: 205px;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    cursor: pointer;
+    color: var(--primary-color);
+    background-color: #fff;
+    border-color: var(--primary-color);
+}
+
+.line-clamp {
+    display: -webkit-box;
+    -webkit-line-clamp: var(--line-clamp, 2);
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.line-clamp.one-line {
+    --line-clamp: 1;
+}
+
+.line-clamp.two-line {
+    --line-clamp: 2;
+}
+
+.line-clamp.three-line {
+    --line-clamp: 3;
+}
+
+.break-all {
+    word-break: break-all;
+}
+
+.heading {
+    font-weight: 700;
+    color: #0d1111;
+}
+
+.section-heading {
+    color: #10375c;
+    font-size: 5rem;
+    font-weight: 600;
+    line-height: 1.2; /* 120% */
+    letter-spacing: -0.1rem;
+}
+
+.section-desc {
+    color: #575f66;
+    font-size: 1.8rem;
+    font-weight: 300;
+    line-height: 1.66; /* 166.667% */
+}
+
+.button-control {
+    display: flex;
+    column-gap: 18px;
+}
+
+.button-control__wrap-icon {
+    outline: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #575f66;
+    color: #575f66;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.button-control__wrap-icon:hover {
+    cursor: pointer;
+    color: #fff;
+    border-color: var(--secondary-color);
+    background-color: var(--secondary-color);
+}
+
+.button-control__next {
+    rotate: 180deg;
+}
